@@ -1,8 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T04:00:00Z",
+  "updatedAt": "2026-11-28T14:00:00Z",
   "apiBaseUrl": "https://api.wyse.co.ke",
-  "fallbackApiBaseUrls": ["https://wyse-api.vercel.app"],
+  "fallbackApiBaseUrls": [
+    "https://wyse-api.vercel.app"
+  ],
   "termsUrl": "https://wyse.co.ke/terms",
-  "privacyPolicyUrl": "https://wyse.co.ke/privacy"
+  "privacyPolicyUrl": "https://wyse.co.ke/privacy",
+  "android": {
+    "latestVersionCode": 1,
+    "latestVersionName": "1.0.0",
+    "minSupportedVersionCode": 1,
+    "releaseNotes": null,
+    "playStoreUrl": null,
+    "apkDownloadUrl": null,
+    "updatePageUrl": "https://wyse.co.ke/update"
+  }
 }
