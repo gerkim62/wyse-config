@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T14:00:00Z",
+  "updatedAt": "2026-11-28T16:29:37.382Z",
   "apiBaseUrl": "https://wyse-api-dev.vercel.app",
   "fallbackApiBaseUrls": [],
   "termsUrl": "https://wyse-web-dev.vercel.app/terms",
@@ -9,9 +9,9 @@
     "latestVersionCode": 1,
     "latestVersionName": "1.0.0-debug",
     "minSupportedVersionCode": 1,
-    "releaseNotes": null,
+    "releaseNotes": "Debug build of Wyse 1.0.0 for testing. Installs alongside the release app.\nUses the dev server and the dev config.\r\nIncludes the calm permissions onboarding.",
     "playStoreUrl": null,
-    "apkDownloadUrl": null,
+    "apkDownloadUrl": "https://github.com/gerkim62/wyse-config/releases/download/android-dev-v1.0.0-debug/wyse-debug-v1.0.0-debug.apk",
     "updatePageUrl": "https://wyse-web-dev.vercel.app/update"
   }
 }
