@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T14:00:00Z",
+  "updatedAt": "2026-11-28T16:31:06.393Z",
   "apiBaseUrl": "https://api.wyse.co.ke",
   "fallbackApiBaseUrls": [
     "https://wyse-api.vercel.app"
@@ -11,9 +11,9 @@
     "latestVersionCode": 1,
     "latestVersionName": "1.0.0",
     "minSupportedVersionCode": 1,
-    "releaseNotes": null,
+    "releaseNotes": "Automatically logs your M-PESA transactions from SMS, fees included.\nTag spending in a tap. Repeat paybills and merchants remember their tag.\nWorks offline and backs up to your Google account.\r\nSmoother onboarding for SMS and overlay permissions.",
     "playStoreUrl": null,
-    "apkDownloadUrl": null,
+    "apkDownloadUrl": "https://github.com/gerkim62/wyse-config/releases/download/android-v1.0.0/wyse-v1.0.0.apk",
     "updatePageUrl": "https://wyse.co.ke/update"
   }
 }
