@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T10:10:37Z",
+  "updatedAt": "2026-11-28T03:15:08Z",
   "apiBaseUrl": "https://api.wyse.co.ke",
   "fallbackApiBaseUrls": [
-    "https://watch-your-spend-api.vercel.app"
+    "https://wyse-api.vercel.app"
   ],
   "termsUrl": "https://wyse.co.ke/terms",
   "privacyPolicyUrl": "https://wyse.co.ke/privacy",
