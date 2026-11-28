@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-28T14:00:00Z",
+  "apiBaseUrl": "https://wyse-api-dev.vercel.app",
+  "fallbackApiBaseUrls": [],
+  "termsUrl": "https://wyse-web-dev.vercel.app/terms",
+  "privacyPolicyUrl": "https://wyse-web-dev.vercel.app/privacy",
+  "android": {
+    "latestVersionCode": 1,
+    "latestVersionName": "1.0.0-debug",
+    "minSupportedVersionCode": 1,
+    "releaseNotes": null,
+    "playStoreUrl": null,
+    "apkDownloadUrl": null,
+    "updatePageUrl": "https://wyse-web-dev.vercel.app/update"
+  }
+}
