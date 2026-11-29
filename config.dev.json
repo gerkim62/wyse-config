@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T16:29:37.382Z",
+  "updatedAt": "2026-11-29T13:12:09.306Z",
   "apiBaseUrl": "https://wyse-api-dev.vercel.app",
   "fallbackApiBaseUrls": [],
   "termsUrl": "https://wyse-web-dev.vercel.app/terms",
   "privacyPolicyUrl": "https://wyse-web-dev.vercel.app/privacy",
   "android": {
-    "latestVersionCode": 1,
-    "latestVersionName": "1.0.0-debug",
+    "latestVersionCode": 2,
+    "latestVersionName": "1.0.1-debug",
     "minSupportedVersionCode": 1,
-    "releaseNotes": "Debug build of Wyse 1.0.0 for testing. Installs alongside the release app.\nUses the dev server and the dev config.\r\nIncludes the calm permissions onboarding.",
+    "releaseNotes": "- Normalized whitespace in incoming M-PESA SMS messages and made date and balance extraction resilient to extra spaces or line breaks.\n- Updated the debug update preview to open the update page URL fetched from remote config.",
     "playStoreUrl": null,
-    "apkDownloadUrl": "https://github.com/gerkim62/wyse-config/releases/download/android-dev-v1.0.0-debug/wyse-debug-v1.0.0-debug.apk",
+    "apkDownloadUrl": "https://github.com/gerkim62/wyse-config/releases/download/android-dev-v1.0.1-debug/wyse-debug-v1.0.1-debug.apk",
     "updatePageUrl": "https://wyse-web-dev.vercel.app/update"
   }
 }
