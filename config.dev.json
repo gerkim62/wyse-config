@@ -1,16 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T02:24:49.147Z",
+  "updatedAt": "2026-12-01T18:26:32.480Z",
   "apiBaseUrl": "https://wyse-api-dev.vercel.app",
   "fallbackApiBaseUrls": [],
   "termsUrl": "https://wyse-web-dev.vercel.app/terms",
   "privacyPolicyUrl": "https://wyse-web-dev.vercel.app/privacy",
   "android": {
-    "latestVersionCode": 5,
-    "latestVersionName": "1.0.4-debug",
+    "latestVersionCode": 6,
+    "latestVersionName": "1.0.5-debug",
     "minSupportedVersionCode": 3,
-    "releaseNotes": "- AI edits keep what you did not mention: add, change or remove tags, details, notes and items, with Undo for removals.\n- Polish checks a tagged payment and says why it changed each thing.\n- Questions from the AI can be answered by tapping or editing a small form.\n- Ask can suggest changes to many payments. Nothing changes until you tap Apply, and you can undo.\n- Polish tags (was Tidy) also deletes unused tags and details and finds spelling repeats.\n- Items can have a quantity, like 2 x bananas.\n- Clearer AI chats with formatting, visible steps and brighter bubbles.\n- Cleaner tag and review screens; the sparkle now means AI only.\n- Update screens show everything new since your version.\n- Daily limits on AI use.",
+    "releaseNotes": "- One AI for asking and polishing: the same screen answers questions, changes many payments and tidies tags and details. It opens with what it can do, and Tags → Polish opens it already checking.\n- Describe a payment in one message, like \"lunch with Betty, 2 chapati and tea\", and AI fills the tag, details, items and note right on the payment. Questions show as small cards with quick answers.\n- Tell it to drop questions a tag should stop asking; nothing changes until you save, and past answers stay.\n- Your most-used tags come first and all show at once; a box to type a new answer is always there; rename or remove a question from the ⋮ menu.\n- The celebration plays when you have tagged everything; other saves show \"Saved\" with Edit. The sheet no longer jumps between steps.\n- Insights: no weekly average from one day, \"Dec 1\" instead of \"Dec 1–1\", \"Nothing spent on Nov 1\", \"<1%\" instead of \"0%\", and it opens on your latest activity.\n- People and places show what you paid them, with fees beside it; period totals still include fees.\n- A Fuliza fee opens like any other transaction, with \"Edit payment\" at the top.\n- Clearer labels and layout: \"16 txns\", \"Show days\", \"How you paid\", titles in the top bar, the app version in your profile.\n- Long Ask replies open at the start, with the steps above the answer.",
     "releases": [
+      {
+        "versionCode": 6,
+        "versionName": "1.0.5-debug",
+        "notes": "- One AI for asking and polishing: the same screen answers questions, changes many payments and tidies tags and details. It opens with what it can do, and Tags → Polish opens it already checking.\n- Describe a payment in one message, like \"lunch with Betty, 2 chapati and tea\", and AI fills the tag, details, items and note right on the payment. Questions show as small cards with quick answers.\n- Tell it to drop questions a tag should stop asking; nothing changes until you save, and past answers stay.\n- Your most-used tags come first and all show at once; a box to type a new answer is always there; rename or remove a question from the ⋮ menu.\n- The celebration plays when you have tagged everything; other saves show \"Saved\" with Edit. The sheet no longer jumps between steps.\n- Insights: no weekly average from one day, \"Dec 1\" instead of \"Dec 1–1\", \"Nothing spent on Nov 1\", \"<1%\" instead of \"0%\", and it opens on your latest activity.\n- People and places show what you paid them, with fees beside it; period totals still include fees.\n- A Fuliza fee opens like any other transaction, with \"Edit payment\" at the top.\n- Clearer labels and layout: \"16 txns\", \"Show days\", \"How you paid\", titles in the top bar, the app version in your profile.\n- Long Ask replies open at the start, with the steps above the answer."
+      },
       {
         "versionCode": 5,
         "versionName": "1.0.4-debug",
@@ -38,7 +43,7 @@
       }
     ],
     "playStoreUrl": null,
-    "apkDownloadUrl": "https://github.com/gerkim62/wyse-config/releases/download/android-dev-v1.0.4-debug/wyse-debug-v1.0.4-debug.apk",
+    "apkDownloadUrl": "https://github.com/gerkim62/wyse-config/releases/download/android-dev-v1.0.5-debug/wyse-debug-v1.0.5-debug.apk",
     "updatePageUrl": "https://wyse-web-dev.vercel.app/update"
   }
 }
