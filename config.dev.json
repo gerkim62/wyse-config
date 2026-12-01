@@ -1,17 +1,44 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T15:33:48.634Z",
+  "updatedAt": "2026-12-01T02:24:49.147Z",
   "apiBaseUrl": "https://wyse-api-dev.vercel.app",
   "fallbackApiBaseUrls": [],
   "termsUrl": "https://wyse-web-dev.vercel.app/terms",
   "privacyPolicyUrl": "https://wyse-web-dev.vercel.app/privacy",
   "android": {
-    "latestVersionCode": 4,
-    "latestVersionName": "1.0.3-debug",
+    "latestVersionCode": 5,
+    "latestVersionName": "1.0.4-debug",
     "minSupportedVersionCode": 3,
-    "releaseNotes": "- Send Tidy a message to ask for a specific rename or merge, like \"merge Snacks into Food\". Its reply shows the changes to check; you still apply each one yourself.\n- If Tidy cannot make a change you asked for, it says so instead of showing nothing.",
+    "releaseNotes": "- AI edits keep what you did not mention: add, change or remove tags, details, notes and items, with Undo for removals.\n- Polish checks a tagged payment and says why it changed each thing.\n- Questions from the AI can be answered by tapping or editing a small form.\n- Ask can suggest changes to many payments. Nothing changes until you tap Apply, and you can undo.\n- Polish tags (was Tidy) also deletes unused tags and details and finds spelling repeats.\n- Items can have a quantity, like 2 x bananas.\n- Clearer AI chats with formatting, visible steps and brighter bubbles.\n- Cleaner tag and review screens; the sparkle now means AI only.\n- Update screens show everything new since your version.\n- Daily limits on AI use.",
+    "releases": [
+      {
+        "versionCode": 5,
+        "versionName": "1.0.4-debug",
+        "notes": "- AI edits keep what you did not mention: add, change or remove tags, details, notes and items, with Undo for removals.\n- Polish checks a tagged payment and says why it changed each thing.\n- Questions from the AI can be answered by tapping or editing a small form.\n- Ask can suggest changes to many payments. Nothing changes until you tap Apply, and you can undo.\n- Polish tags (was Tidy) also deletes unused tags and details and finds spelling repeats.\n- Items can have a quantity, like 2 x bananas.\n- Clearer AI chats with formatting, visible steps and brighter bubbles.\n- Cleaner tag and review screens; the sparkle now means AI only.\n- Update screens show everything new since your version.\n- Daily limits on AI use."
+      },
+      {
+        "versionCode": 4,
+        "versionName": "1.0.3-debug",
+        "notes": "- Send Tidy a message to ask for a specific rename or merge, like \"merge Snacks into Food\". Its reply shows the changes to check; you still apply each one yourself.\n- If Tidy cannot make a change you asked for, it says so instead of showing nothing."
+      },
+      {
+        "versionCode": 3,
+        "versionName": "1.0.2-debug",
+        "notes": "- Details can be asked for money in, money out, or both.\n- Fuliza fees follow their payment and show its details; they never ask to be tagged. Rename tags freely; deleting the fees tag asks where fees should go.\n- Payments can list their items, with a total showing what is missing or over.\n- AI help when tagging: say what a payment was for, answer or skip follow-ups, then check. Nothing saves until you submit.\n- Tidy on Tags suggests renames and merges; you apply, edit or skip each.\n- Ask AI on Insights answers spending questions, shows its steps and the transactions used. Balances, phone numbers and SMS are shared only if you tap Allow.\n- AI screens work like chats and need a connection and a server with AI on.\n- Tags used one way (in or out) for a person are now suggested the other way too, unless your history differs.\n- Tap a tag for its summary, or a count to see those transactions in Activity. Search shows the detail that matched.\n- Details removed from a tag still show on older transactions.\n- Opening the app makes one small check instead of a full sync. Pull down on Activity to fetch changes.\n- Fixed Google sign-in on test builds and tags lost when saved during an upload.\n- Database upgrades keep your payments; tags and answers saved on Fuliza fees are cleared."
+      },
+      {
+        "versionCode": 2,
+        "versionName": "1.0.1-debug",
+        "notes": "- Normalized whitespace in incoming M-PESA SMS messages and made date and balance extraction resilient to extra spaces or line breaks.\n- Updated the debug update preview to open the update page URL fetched from remote config."
+      },
+      {
+        "versionCode": 1,
+        "versionName": "1.0.0-debug",
+        "notes": "Debug build of Wyse 1.0.0 for testing. Installs alongside the release app.\nUses the dev server and the dev config.\nIncludes the calm permissions onboarding."
+      }
+    ],
     "playStoreUrl": null,
-    "apkDownloadUrl": "https://github.com/gerkim62/wyse-config/releases/download/android-dev-v1.0.3-debug/wyse-debug-v1.0.3-debug.apk",
+    "apkDownloadUrl": "https://github.com/gerkim62/wyse-config/releases/download/android-dev-v1.0.4-debug/wyse-debug-v1.0.4-debug.apk",
     "updatePageUrl": "https://wyse-web-dev.vercel.app/update"
   }
 }
